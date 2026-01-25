@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Value of Disagreement – Jean-Marie Valheur</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+  <article class="card">
+    <h2>Value of Disagreement.html</h2>
+    <p class="meta">November 6, 2025</p>
+
+    <p>The Value of Disagreement</p>
+    <p>(Write your essay here in simple paragraphs.)</p>
+    <p>You can add <em>italic</em>, <strong>bold</strong>, and links like
+      <a href="https://www.quora.com/profile/Jean-Marie-Valheur" target="_blank" rel="noopener">this</a>.
+    </p>
+  </article>
+
+  <div id="footer-placeholder"></div>
+
+    <script>
+        (async () => {
+            const el = document.getElementById('header-placeholder');
+            el.innerHTML = await (await fetch('../header.html', {cache:'no-store'})).text();
+        })();
+    </script>
+
+  <script>
+    fetch('../footer.html').then(r=>r.text())
+      .then(html=>document.getElementById('footer-placeholder').innerHTML=html);
+  </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Aaron's Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="/assets/Jean-Marie_Valheur_pfp.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <!-- connecting to the stylesheet --> 
+    <script defer src="main.js"></script> <!-- connecting to the js --> 
+    <meta name="description" content="Jean-Marie Valheur's website.">
+    <link rel="canonical" href="https://jean-marie-valheur.netlify.app/contact.html">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <section id="contact">
+        <h2>Get in Touch</h2>
+    
+        <!-- Add a wrapper around the buttons to use flexbox layout -->
+        <div class="social-buttons">
+            <!-- Gmail Button, opens JMV's email in a new tab -->
+            <a 
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=jeanmarievalheur2@yahoo.com&su=Hey%20Jean-Marie&body=Hi%20there!" target="_blank">
+                <img src="assets/gmail_logo.png" alt="Gmail button" class="contact-icon">
+            </a> 
+
+            <!-- Phone Button (Copies to Clipboard) -->
+            <button onclick="copyToClipboard('<number>', 'Phone number')">
+                <img src="assets/phone_image2.png" alt="Phone button" class="contact-icon">
+            </button>
+            
+            <!-- Instagram Button, opens JMV's Insta in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/instagram_logo.png" alt="Instagram button" class="contact-icon">
+            </a>
+    
+            <!-- Facebook Button, opens JMV's Facebook in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/facebook_logo.png" alt="Facebook button" class="contact-icon">
+            </a>
+    
+            <!-- Twitter/"X" Button, opens JMV's Twitter/"X" in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/twitter_x_logo.png" alt="Twitter/X button" class="contact-icon">
+            </a>
+    
+            <!-- LinkedIn Button, opens JMV's LinkedIn in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/linkedin_logo.png" alt="LinkedIn button" class="contact-icon">
+            </a>
+    
+            <!-- Discord Button (Copies to Clipboard), and opens in new tab -->
+            <button onclick="copyToClipboard('<username placeholder>', 'Discord username')">
+                <a href="https://placehold.co/" target="_blank">
+                    <img src="assets/discord_logo.png" alt="Discord button" class="contact-icon">
+                    <!-- https://discord.com/users/284900755159384065 -->
+                </a>
+            </button>
+        </div>
+    </section> 
+
+    <p style="text-align: center;"><b>Note</b>: When contacting me, please give me the context of who you are (such 
+        as your name, and how we know each other).</p>
+    
+    <hr style="width: 1100px"> <!-- —————————— -->
+    
+    <section id="contact">
+        <h2>See what I do on other social medias:</h2>
+    
+        <!-- Add a wrapper around the buttons to use flexbox layout -->
+        <div class="social-buttons"> 
+            <!-- Quora Button, opens JMV's Quora in a new tab -->
+            <a href="https://www.quora.com/profile/Jean-Marie-Valheur" target="_blank">
+                <img src="assets/quora_logo.png" alt="Quora button" class="contact-icon">
+            </a>
+
+            <!-- Medium Button, opens JMV's Medium in a new tab -->
+            <a href="https://medium.com/@jeanmarievalheur" target="_blank">
+                <img src="assets/medium_logo.png" alt="Medium button" class="contact-icon">
+            </a>
+    
+            <!-- Pinterest Button, opens JMV's Pinterest in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/pinterest_logo.png" alt="Pinterest button" class="contact-icon">
+            </a>
+    
+            <!-- Reddit Button, opens JMV's Reddit in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/reddit_logo.png" alt="Reddit button" class="contact-icon">
+            </a>
+    
+            <!-- Spotify Button, opens JMV's Spotify in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/spotify_logo.png" alt="Spotify button" class="contact-icon">
+            </a>
+    
+            <!-- YouTube Button, and JMV's YouTube channel in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/youtube_logo.png" alt="YouTube button" class="contact-icon">
+            </a>
+
+            <!-- TikTok Button, and JMV's TikTok channel in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/TikTok_logo.png" alt="TikTok button" class="contact-icon">
+            </a>
+
+            <!-- GitHub Button, and JMV's GutHub repositories in a new tab -->
+            <a href="https://placehold.co/" target="_blank">
+                <img src="assets/GitHub_logo_circular.png" alt="GitHub button" class="contact-icon">
+            </a>
+        </div>
+    </section> 
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        (async () => {
+            const el = document.getElementById('header-placeholder');
+            el.innerHTML = await (await fetch('header.html', {cache:'no-store'})).text();
+        })();
+    </script>
+
+    <script>
+    // dynamically load the footer.html content into the placeholder
+    fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        })
+        .catch(err => console.error('Error loading footer:', err));
+    </script>
+</body>
+</html>
