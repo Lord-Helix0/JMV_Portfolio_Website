@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="../assets/Jean-Marie_Valheur_pfp.jpeg">
+    <link rel="icon" type="image/png" href="/assets/img/Jean-Marie_Valheur_pfp.jpeg">
     <title>Blog — Jean-Marie Valheur</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <div id="header-placeholder"></div>
@@ -19,9 +19,10 @@
     </section>
 
     <div id="footer-placeholder"></div>
+
     <script>
       // load footer
-      fetch("../footer.html")
+      fetch("/_partials/footer.html")
         .then((r) => r.text())
         .then(
           (html) =>
@@ -58,7 +59,7 @@
     <script>
         (async () => {
             const el = document.getElementById('header-placeholder');
-            el.innerHTML = await (await fetch('../header.html', {cache:'no-store'})).text();
+            el.innerHTML = await (await fetch('/_partials/header.html', {cache:'no-store'})).text();
         })();
     </script>
   </body>

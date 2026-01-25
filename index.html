@@ -99,11 +99,7 @@
     <section id="connect" class="card">
         <h2>Follow & Contact</h2>
         <p>
-            You can read my latest on Quora, where I've written for 
-            [<i><span id="elapsed"></span></i>], 
-            and connected with 
-            <a href="https://www.quora.com/What-s-something-you-feel-proud-of-yourself/answer/Jean-Marie-Valheur" target="_blank" rel="noopener">
-            nearly 130,000 readers </a>!
+            You can read my latest on Quora, where I've written for [<i><span id="elapsed"></span></i>], and connected with <a href="https://www.quora.com/What-s-something-you-feel-proud-of-yourself/answer/Jean-Marie-Valheur" target="_blank" rel="noopener">over 130,000 readers</a>!
         </p>
 
         <div id="highlights-placeholder"></div>
@@ -163,7 +159,7 @@
 
     <script>
         // dynamically load the footer.html content into the placeholder
-        fetch('footer.html')
+        fetch('/_partials/footer.html')
             .then(response => response.text())
             .then(data => {
                 document.getElementById('footer-placeholder').innerHTML = data;
@@ -173,7 +169,7 @@
 
     <script>
         // dynamically load the highlights.html content into the placeholder
-        fetch('highlights.html')
+        fetch('/_partials/highlights.html')
             .then(response => response.text())
             .then(data => {
                 document.getElementById('highlights-placeholder').innerHTML = data;
@@ -184,7 +180,7 @@
     <script>
         (async () => {
             const el = document.getElementById('header-placeholder');
-            el.innerHTML = await (await fetch('header.html', {cache:'no-store'})).text();
+            el.innerHTML = await (await fetch('/_partials/header.html', {cache:'no-store'})).text();
         })();
     </script>
 

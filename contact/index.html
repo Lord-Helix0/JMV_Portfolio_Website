@@ -119,13 +119,13 @@
     <script>
         (async () => {
             const el = document.getElementById('header-placeholder');
-            el.innerHTML = await (await fetch('header.html', {cache:'no-store'})).text();
+            el.innerHTML = await (await fetch('/_partials/header.html', {cache:'no-store'})).text();
         })();
     </script>
 
     <script>
     // dynamically load the footer.html content into the placeholder
-    fetch('footer.html')
+    fetch('/_partials/footer.html')
         .then(response => response.text())
         .then(data => {
             document.getElementById('footer-placeholder').innerHTML = data;
